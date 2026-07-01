@@ -1,0 +1,403 @@
+canonical_identifier: bkk:krp/KR6i0557/v1
+canonical_location: https://kanripo.org/bkk/KR6i0557/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 圓覺經大疏釋義鈔
+  identifiers:
+    alt_id:
+    - X09n0245
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X09/X09n0245.xml
+    old_id: X09n0245
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0557_000.yaml, hash: 'sha256:901b9a174dd5c63cd46891dc4af3ff5d13def0d4ac2c6149af3c62f16f99ae2d'}
+  - {seq: 2, filename: KR6i0557_002.yaml, hash: 'sha256:60dd6032e18c8d0054c45d10b5e12766891925b46756668fd21b7084c70040bc'}
+  - {seq: 3, filename: KR6i0557_003.yaml, hash: 'sha256:286e5102f476b1d2a6a124de07335819a5975d68a6b2eacc78726222c58b57f6'}
+  - {seq: 4, filename: KR6i0557_004.yaml, hash: 'sha256:2cd8ea8833c1e8298554eabf8f1e0ce5233fbc9dcffb8924a986e9114d212516'}
+  - {seq: 5, filename: KR6i0557_005.yaml, hash: 'sha256:d0b5b92788b758abf96d22129c6dd839700eecc97a88eeb4745a11138459268f'}
+  - {seq: 6, filename: KR6i0557_006.yaml, hash: 'sha256:9408365087c08df995bf6286968e38ba9d520d9421e8540f0556d23ad3195812'}
+  - {seq: 7, filename: KR6i0557_007.yaml, hash: 'sha256:c4479becf250112e80cb6773bd9e6656adeb1f4a880ebf166e66bdde4ce0fff5'}
+  - {seq: 8, filename: KR6i0557_008.yaml, hash: 'sha256:a4081f25209744fcd45ab4fb66bca8b4f26544e7c9e866f2b4333eff214a0599'}
+  - {seq: 9, filename: KR6i0557_009.yaml, hash: 'sha256:7cd128789f1582d6e64e0773e89d50857883f8d0734d916f630b31e4f77ab7a5'}
+  - {seq: 10, filename: KR6i0557_010.yaml, hash: 'sha256:0458a941856af786fb07037d93ff6ce9f308b1032b94b9d6cead10821c76a9aa'}
+  - {seq: 11, filename: KR6i0557_011.yaml, hash: 'sha256:7caee0dd1ec79605bba71feca910fc79222c91f6a139afd87e103e7fa4ed760c'}
+  - {seq: 12, filename: KR6i0557_012.yaml, hash: 'sha256:6be6b8579d24c4be16849518055ad251eb70f24a01561378f1ab12184e8b0828'}
+  - {seq: 13, filename: KR6i0557_013.yaml, hash: 'sha256:4364245222f5e909f07a93e888cec0dfbac4d18384eea0f3780f1364e7268a15'}
+  - {seq: 14, filename: KR6i0557_014.yaml, hash: 'sha256:5dd0f3fd0d3fcf275d9bc21d87485b599ae869eeff3fd5cd24f88d34e2d1c58b'}
+  - {seq: 15, filename: KR6i0557_015.yaml, hash: 'sha256:19b26722ec76425fd77232202a0d8d713db8b2135df79fadeeed66f21fd9aebb'}
+  - {seq: 16, filename: KR6i0557_016.yaml, hash: 'sha256:5f9af39408d0d70eb56b43379e3cabe363352d2665339bf028d1698b99c778d5'}
+  - {seq: 17, filename: KR6i0557_017.yaml, hash: 'sha256:1bfa34c68b6cc8d0de907c4a974e3dd015a8c91d65d4f01f4daea318a737ebb2'}
+  - {seq: 18, filename: KR6i0557_018.yaml, hash: 'sha256:dd61c23c3fc075a899351288179988cd5aed69dbcd7e0ee645c78dcf50ba2d31'}
+  - {seq: 19, filename: KR6i0557_019.yaml, hash: 'sha256:95d502461ea264783a73c8e16a2b3940f4a7fe1016fcfccbbb6c093ff19da6ec'}
+  - {seq: 20, filename: KR6i0557_020.yaml, hash: 'sha256:133ffc1e438e2b54056274dc2b0a81f183d14c4ae6d49abe93152242acadc2e5'}
+  - {seq: 21, filename: KR6i0557_021.yaml, hash: 'sha256:14621b9d11b1c76c63e07aac205f3e2e0980b71a513507d1d504ce67344fdf5e'}
+  - {seq: 22, filename: KR6i0557_022.yaml, hash: 'sha256:439bba4c6ae1c8b9f80e5279b2a7ab4755d155181fa0f2afae783b85877c959d'}
+  - {seq: 23, filename: KR6i0557_023.yaml, hash: 'sha256:5cf0d1bc4f3689c2119a6a77af4781f2f34547e8d64b030af01b5bbf82e0df81'}
+  - {seq: 24, filename: KR6i0557_024.yaml, hash: 'sha256:9a12cd5b189927f7e42e4c761cbf8b0ca5d80f51ae74d778bd0a25b8e90baa7d'}
+  - {seq: 25, filename: KR6i0557_025.yaml, hash: 'sha256:657f55a1b836500f29d4077cf004e3eb76cc9cc7c25ee321c91be47b41957d07'}
+  - {seq: 26, filename: KR6i0557_026.yaml, hash: 'sha256:b696696c0e931243178ecef3d11b1e6b72733146af99834d852d4079f1e7382c'}
+  - {seq: 27, filename: KR6i0557_027.yaml, hash: 'sha256:7f0e33dba63672f2c0cc079ace1117755d6b83286df4fdee14feacd544661302'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6i0557_000.markers.yaml, hash: 'sha256:902d951cab641f350ae164d0b1e6706118c4389aa042b2e81a9e8e05a817d442'}
+  - {seq: 2, role: markers, filename: assets/KR6i0557_002.markers.yaml, hash: 'sha256:5423404873ca1efb26681d92808f8ae9283ac52bcc86483ecefc438e5fd335f5'}
+  - {seq: 3, role: markers, filename: assets/KR6i0557_003.markers.yaml, hash: 'sha256:89b617ef31c191ac633ac88435e316db85b40611be833abf2fdfe3a0c22ae955'}
+  - {seq: 4, role: markers, filename: assets/KR6i0557_004.markers.yaml, hash: 'sha256:fc548e7f97265eaafb86d150f09b409f3a6072291cd444b80f9c0f5ccedec917'}
+  - {seq: 5, role: markers, filename: assets/KR6i0557_005.markers.yaml, hash: 'sha256:1a8dad83c63bbade48b368e24f0a71b7d72d349542764d29aba233cd9b712130'}
+  - {seq: 6, role: markers, filename: assets/KR6i0557_006.markers.yaml, hash: 'sha256:9172edbc2df41efa1f12994c7117a70e4f28787a984a69d80d1de4d59fe55568'}
+  - {seq: 7, role: markers, filename: assets/KR6i0557_007.markers.yaml, hash: 'sha256:b390efdfe0c4a0c0b991cc2bbb21f58abd9c0be79e09262355722cd001bfed95'}
+  - {seq: 8, role: markers, filename: assets/KR6i0557_008.markers.yaml, hash: 'sha256:fcf3d1ed1747c713b33f37a4a97893b3a739990a2c762076a293184f6ae8b5fa'}
+  - {seq: 9, role: markers, filename: assets/KR6i0557_009.markers.yaml, hash: 'sha256:62a987ed3623aa57f6933ec003576ebd3b06ecad2916dc30876d2ae9dcb21aa1'}
+  - {seq: 10, role: markers, filename: assets/KR6i0557_010.markers.yaml, hash: 'sha256:63cbe5c405b840f51c8e88b19283bb4f09eed28e06395ebc94981db542562f42'}
+  - {seq: 11, role: markers, filename: assets/KR6i0557_011.markers.yaml, hash: 'sha256:7dd0dac37d12aa6b9d76d8ee2e1ca91354f7aa62b4372e2c0f6fda11d57dc6c3'}
+  - {seq: 12, role: markers, filename: assets/KR6i0557_012.markers.yaml, hash: 'sha256:0657c9367266a8df4cbaeb3ce2ec9c340423723b505e23ec45f68809732c2447'}
+  - {seq: 13, role: markers, filename: assets/KR6i0557_013.markers.yaml, hash: 'sha256:e36e8d033adf22f786c450f5cfa8b8e6899929846e7aedccf1e99764f8239729'}
+  - {seq: 14, role: markers, filename: assets/KR6i0557_014.markers.yaml, hash: 'sha256:365e0a6d1c91cfa217e050efb67560669f5ab4cb6ba0d145dc11cdb609a000d5'}
+  - {seq: 15, role: markers, filename: assets/KR6i0557_015.markers.yaml, hash: 'sha256:a5accac0184ec032cc4a0508e526646c01141867175166306b8fb20d2573083a'}
+  - {seq: 16, role: markers, filename: assets/KR6i0557_016.markers.yaml, hash: 'sha256:702a62c2cee41f87f2516aeacd7f932acd6b35095a54fc56db8d663a16f8f6cd'}
+  - {seq: 17, role: markers, filename: assets/KR6i0557_017.markers.yaml, hash: 'sha256:c6748a1645cbf7033928c025666fadea8d36447acdf289a167700926f3b3d023'}
+  - {seq: 18, role: markers, filename: assets/KR6i0557_018.markers.yaml, hash: 'sha256:6c59e18155f76ba84c68b14aa716ea71b469c0532701b7bb2b5b311df3208ad6'}
+  - {seq: 19, role: markers, filename: assets/KR6i0557_019.markers.yaml, hash: 'sha256:fb1f2e38196345dd4a2a885ffbcec001fd591ddd3635f94a4ba9e70f6d8c40db'}
+  - {seq: 20, role: markers, filename: assets/KR6i0557_020.markers.yaml, hash: 'sha256:349146ed16336a43d23ac6ce6ea61cc69c53dbf53cd775e096ab1de09265c4eb'}
+  - {seq: 21, role: markers, filename: assets/KR6i0557_021.markers.yaml, hash: 'sha256:c77248eb1eb0038873863f8a441c08ef13332b18354ae2ecec32f2c55cf81164'}
+  - {seq: 22, role: markers, filename: assets/KR6i0557_022.markers.yaml, hash: 'sha256:a5d0bd832ad11e10ceafef04458dfac091437b128d6615989c8a55f37f5c23e9'}
+  - {seq: 23, role: markers, filename: assets/KR6i0557_023.markers.yaml, hash: 'sha256:2be8a37315c946d8080f3927faf8f19a9fa739fa7c2b3a1e19242c0b8bae4ba5'}
+  - {seq: 24, role: markers, filename: assets/KR6i0557_024.markers.yaml, hash: 'sha256:3881b4d8b9a8ef59b3ade6036a0d4a048dd534e5cab935965a8d7a56f28c5c9b'}
+  - {seq: 25, role: markers, filename: assets/KR6i0557_025.markers.yaml, hash: 'sha256:e60d5aa7058ea221cc87ccf32667583e0ef91d284d4d32d89b03627a7b017a0d'}
+  - {seq: 26, role: markers, filename: assets/KR6i0557_026.markers.yaml, hash: 'sha256:c89537dcb836a388d345ac526c01a864758496d07635ac25d10f3c71d22eb605'}
+  - {seq: 27, role: markers, filename: assets/KR6i0557_027.markers.yaml, hash: 'sha256:f6071b1d1c668066d955077a41ee4b5267ce67be4394e0b73eadf88a9841a667'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6i0557_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: No. 245-A 大方廣圓覺經大鈔序
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6i0557_X_1a-juan-start
+    span:
+    - body
+    - 0
+    - 19860
+  label: 圓覺經大疏釋義鈔卷第一之上
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6i0557_X_1a-mulu-1
+    span:
+    - body
+    - 11
+    - 11
+  label: 前文
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6i0557_X_1a-mulu-2
+    span:
+    - body
+    - 41
+    - 41
+  label: 一總標宗意
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6i0557_X_1b-juan-start
+    span:
+    - body
+    - 0
+    - 18564
+  label: 圓覺經大疏釋義鈔卷第一之下
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6i0557_X_1b-mulu-1
+    span:
+    - body
+    - 13302
+    - 13302
+  label: 二歸敬請加
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6i0557_X_2a-juan-start
+    span:
+    - body
+    - 0
+    - 19976
+  label: 圓覺經大疏釋義鈔卷第二之上釋疏終權實對辨中立三種教
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6i0557_X_2b-juan-start
+    span:
+    - body
+    - 0
+    - 19846
+  label: 圓覺經大疏釋義鈔卷第二之下
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6i0557_X_3a-juan-start
+    span:
+    - body
+    - 0
+    - 16360
+  label: 圓覺經大疏釋義鈔卷第三之上終第八修證階差門
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6i0557_X_3b-juan-start
+    span:
+    - body
+    - 0
+    - 19624
+  label: 圓覺經大疏釋義鈔卷第三之下
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6i0557_X_4a-juan-start
+    span:
+    - body
+    - 0
+    - 16261
+  label: 圓覺經大疏釋義鈔卷第四之上
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6i0557_X_4a-mulu-1
+    span:
+    - body
+    - 7211
+    - 7211
+  label: 三開章釋文
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6i0557_X_4b-juan-start
+    span:
+    - body
+    - 0
+    - 13465
+  label: 圓覺經大疏釋義鈔卷第四之下
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6i0557_X_5a-juan-start
+    span:
+    - body
+    - 0
+    - 20009
+  label: 圓覺經大疏釋義鈔卷第五之上
+  type: juan
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6i0557_X_5b-juan-start
+    span:
+    - body
+    - 0
+    - 20134
+  label: 圓覺經大疏釋義鈔卷第五之下
+  type: juan
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6i0557_X_6a-juan-start
+    span:
+    - body
+    - 0
+    - 13079
+  label: 圓覺經大疏釋義鈔卷第六之上
+  type: juan
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6i0557_X_6b-juan-start
+    span:
+    - body
+    - 0
+    - 16757
+  label: 圓覺經大疏釋義鈔卷第六之下
+  type: juan
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6i0557_X_7a-juan-start
+    span:
+    - body
+    - 0
+    - 18126
+  label: 圓覺經大疏釋義鈔卷第七之上始法空章中終世間諸法
+  type: juan
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6i0557_X_7b-juan-start
+    span:
+    - body
+    - 0
+    - 19552
+  label: 圓覺經大疏釋義鈔卷第七之下始法空章中終世間諸法
+  type: juan
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6i0557_X_8a-juan-start
+    span:
+    - body
+    - 0
+    - 14654
+  label: 圓覺經大疏釋義鈔卷第八之上
+  type: juan
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6i0557_X_8b-juan-start
+    span:
+    - body
+    - 0
+    - 15767
+  label: 圓覺經大疏釋義鈔卷第八之下
+  type: juan
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6i0557_X_9a-juan-start
+    span:
+    - body
+    - 0
+    - 25550
+  label: 圓覺經大疏釋義鈔卷第九之上終五道義門
+  type: juan
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6i0557_X_9b-juan-start
+    span:
+    - body
+    - 0
+    - 18860
+  label: 圓覺經大疏釋義鈔卷第九之下
+  type: juan
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6i0557_X_10a-juan-start
+    span:
+    - body
+    - 0
+    - 14406
+  label: 圓覺經大疏釋義鈔卷第十之上
+  type: juan
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6i0557_X_10b-juan-start
+    span:
+    - body
+    - 0
+    - 13402
+  label: 圓覺經大疏釋義鈔卷第十之下
+  type: juan
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6i0557_X_11a-juan-start
+    span:
+    - body
+    - 0
+    - 19473
+  label: 圓覺經大疏釋義鈔卷第十一之上始淨慧章終威德章中幻觀
+  type: juan
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6i0557_X_11b-juan-start
+    span:
+    - body
+    - 0
+    - 12770
+  label: 圓覺經大疏釋義鈔卷第十一之下
+  type: juan
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6i0557_X_12a-juan-start
+    span:
+    - body
+    - 0
+    - 13355
+  label: 圓覺經大疏釋義鈔卷第十二之上
+  type: juan
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6i0557_X_12b-juan-start
+    span:
+    - body
+    - 0
+    - 14346
+  label: 圓覺經大疏釋義鈔卷第十二之下
+  type: juan
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6i0557_X_13a-juan-start
+    span:
+    - body
+    - 0
+    - 15115
+  label: 圓覺經大疏釋義鈔卷第十三之上
+  type: juan
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6i0557_X_13b-juan-start
+    span:
+    - body
+    - 0
+    - 14460
+  label: 圓覺經大疏釋義鈔卷第十三之下
+  type: juan
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6i0557_X_13b-mulu-1
+    span:
+    - body
+    - 10795
+    - 10795
+  label: 四慶讚迴向
+  type: mulu
+  level: 1
+hash: sha256:142f4247f6193f1e8f71ccab084761bb98ae014a516496d952d92f38af3b4fc9
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
