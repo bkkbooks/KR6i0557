@@ -8,7 +8,7 @@ body:
   hash: sha256:30889785bdea3b3a14c0dffdd3474253b99a0c21a6cab7027a7a443d58acc9f3
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 圓覺經大疏釋義鈔卷第四之上, id: KR6i0557_X_4a-juan-start, juan_n: 4a, jhead: 圓覺經大疏釋義鈔卷第四之上}
-  - {type: 其他, offset: 7211, content: 三開章釋文, id: KR6i0557_X_4a-mulu-1, level: '1'}
+  - {type: 'cbeta:mulu', offset: 7211, content: 三開章釋文, id: KR6i0557_X_4a-mulu-1, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 16261, content: 圓覺經大疏釋義鈔卷第四之上, id: KR6i0557_X_4a-juan-end, juan_n: 4a, jhead: 圓覺經大疏釋義鈔卷第四之上}
 metadata:
   title: 圓覺經大疏釋義鈔
@@ -18,4 +18,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X09/X09n0245.xml
     old_id: X09n0245
-hash: sha256:6990c615a22e892270b6d95460242d5ad1fba7a77bb44edd4ce6686779010164
+hash: sha256:a82e4869b7d37664c6be1f8509fc92c8f955f26e7c279a5aab230eb4ab968345

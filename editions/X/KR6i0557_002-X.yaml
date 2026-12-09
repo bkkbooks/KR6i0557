@@ -8,8 +8,8 @@ body:
   hash: sha256:378ffa33cfa811b7e1d4a0218c893b5e0c0b3620b471c211f07a078667c12ae0
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 圓覺經大疏釋義鈔卷第一之上, id: KR6i0557_X_1a-juan-start, juan_n: 1a, jhead: 圓覺經大疏釋義鈔卷第一之上}
-  - {type: 其他, offset: 11, content: 前文, id: KR6i0557_X_1a-mulu-1, level: '1'}
-  - {type: 其他, offset: 41, content: 一總標宗意, id: KR6i0557_X_1a-mulu-2, level: '1'}
+  - {type: 'cbeta:mulu', offset: 11, content: 前文, id: KR6i0557_X_1a-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 41, content: 一總標宗意, id: KR6i0557_X_1a-mulu-2, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 19860, content: 圓覺經大疏釋義鈔卷第一之上, id: KR6i0557_X_1a-juan-end, juan_n: 1a, jhead: 圓覺經大疏釋義鈔卷第一之上}
 metadata:
   title: 圓覺經大疏釋義鈔
@@ -19,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X09/X09n0245.xml
     old_id: X09n0245
-hash: sha256:7e5696cb7655b7faea41a04a9a5e89170318bc434e1de811e396f128942d20b3
+hash: sha256:02dcdd98c26654b66e09a38aac85ae17529d1b46686dc1fa2d774125957958b5
